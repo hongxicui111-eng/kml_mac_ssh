@@ -1,0 +1,4 @@
+interface:
+  display_name: "kml_mac_ssh"
+  short_description: "诊断 Mac 上 KML 的 SCP 传输、VS Code 连接和插件安装问题"
+  default_prompt: "用 $kml-mac-ssh 排查我在 Mac 上连接 KML 开发机时的文件传输和 VS Code 扩展安装问题。"
